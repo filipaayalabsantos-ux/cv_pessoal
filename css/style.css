@@ -1,0 +1,356 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CORES */
+:root {
+    --rosa-claro: #f8c8dc;
+    --rosa-suave: #fde4ec;
+    --rosa-escuro: #d63384;
+    --branco: #ffffff;
+    --cinza: #555;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--rosa-suave);
+    color: var(--cinza);}
+
+/* NAVBAR */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background-color: var(--rosa-claro);
+    padding: 15px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--rosa-escuro);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: black;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    color: var(--rosa-escuro);
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+header {
+    animation-delay: 0.2s;
+}
+
+.container {
+    animation-delay: 0.4s;
+}
+
+.projeto {
+    animation-delay: 0.6s;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background-color: var(--branco);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* IMAGENS */
+img {
+    max-width: 200px;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* BOTÃO */
+.botao {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--rosa-escuro);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.botao, button {
+    transition: all 0.3s ease;
+}
+
+.botao:hover, button:hover {
+    transform: scale(1.05);
+}
+.botao:hover {
+
+    background-color: #b0256b;
+}
+
+/* SEÇÕES */
+h2 {
+    color: var(--rosa-escuro);
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* PORTFÓLIO */
+.projeto {
+    margin-bottom: 30px;
+    padding: 15px;
+    border-left: 4px solid var(--rosa-claro);
+    background-color: #fff0f5;
+    border-radius: 8px;
+}
+
+.projeto {
+    transition: 0.3s;
+}
+
+.projeto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* FORMULÁRIO */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid var(--rosa-claro);
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px;
+    background-color: var(--rosa-escuro);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b0256b;
+}
+
+/* ANIMAÇÃO BASE */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* APLICAR ANIMAÇÃO */
+header,
+.container,
+.projeto,
+form {
+    animation: fadeUp 0.8s ease forwards;
+}
+
+nav a {
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -3px;
+    left: 0;
+    background-color: var(--rosa-escuro);
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.fotos-auto {
+    display: flex;
+    gap: 10px; /* espaço entre imagens */
+}
+
+.fotos-auto img {
+    width: 150px; /* ou outro tamanho */
+    height: auto;
+}
+
+.fotos-natureza {
+    display: flex;
+    gap: 10px;
+}
+
+.fotos-natureza img {
+    width: 150px;
+    height: auto;
+}
+
+ul {
+    padding-left: 20px; /* espaço à esquerda */
+}
+
+.fotos-animal {
+    display: flex;
+    gap: 10px;
+}
+
+.fotos-animal img {
+    width: 150px;
+    height: auto;
+}
+
+
+.fotos-auto,
+.fotos-natureza,
+.fotos-animal {
+    display: flex;
+    gap: 10px;
+}
+
+.fotos-auto img,
+.fotos-natureza img,
+.fotos-animal img {
+    width: 150px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fotos-auto img:hover,
+.fotos-natureza img:hover,
+.fotos-animal img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.projeto {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: aparecer 0.8s ease forwards;
+}
+
+.projeto:nth-child(1) { animation-delay: 0.2s; }
+.projeto:nth-child(2) { animation-delay: 0.4s; }
+.projeto:nth-child(3) { animation-delay: 0.6s; }
+
+@keyframes aparecer {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.profile-img {
+    width: 220px;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+
+    transition: 
+        transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1),
+        box-shadow 0.5s ease;
+}
+.profile-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+body {
+    animation: pageLoad 0.8s ease;
+}
+
+@keyframes pageLoad {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #ec71a4;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d63384;
+    transform: translateY(-3px);
+}
+
+body {
+    animation: pageLoad 0.7s ease;
+}
+
+@keyframes pageLoad {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
